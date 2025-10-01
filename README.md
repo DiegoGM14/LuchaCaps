@@ -21,7 +21,9 @@
 
 ---
 
+## 🎨 Diseño
 
+El sitio utiliza una paleta visual oscura con acentos vibrantes, tipografía clara y tarjetas elevadas para destacar cada producto. Optimizado para dispositivos móviles y escritorio.
 
 ---
 
