@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opiniones>
+    <!-- Opiniones para producto 1 - JC all logos -->
+    <producto id="1">
+        <opinion>
+            <usuario>JuanP</usuario>
+            <comentario>Excelente calidad, el material se siente muy resistente y el diseño está increíble. Totalmente recomendada.</comentario>
+            <calificacion>5</calificacion>
+            <fecha>2025-01-10</fecha>
+        </opinion>
+        <opinion>
+            <usuario>MariaG</usuario>
+            <comentario>Me encanta el fit, queda perfecta y los logos se ven muy bien. Llegó súper rápido.</comentario>
+            <calificacion>5</calificacion>
+            <fecha>2025-01-12</fecha>
+        </opinion>
+    </producto>
+    <!-- Opiniones para producto 2 - New Era alllogos -->
+    <producto id="2">
+        <opinion>
+            <usuario>CarlosR</usuario>
+            <comentario>La gorra está bien pero esperaba que fuera un poco más grande. El color se ve mejor en persona.</comentario>
+            <calificacion>4</calificacion>
+            <fecha>2025-01-08</fecha>
+        </opinion>
+        <opinion>
+            <usuario>AnaM</usuario>
+            <comentario>Perfecta para el gym, muy cómoda y el material no se deforma. El envío fue rapidísimo.</comentario>
+            <calificacion>5</calificacion>
+            <fecha>2025-01-11</fecha>
+        </opinion>
+    </producto>
+    <!-- Opiniones para producto 3 - Sad boyz -->
+    <producto id="3">
+        <opinion>
+            <usuario>LuisF</usuario>
+            <comentario>El diseño está genial, muy original. La calidad es buena aunque el precio me pareció un poco alto.</comentario>
+            <calificacion>4</calificacion>
+            <fecha>2025-01-09</fecha>
+        </opinion>
+    <opinion><usuario>piedrin</usuario><comentario>masomenos buena</comentario><calificacion>3</calificacion><fecha>2025-09-06</fecha></opinion></producto>
+<producto id="4"><opinion><usuario>Diego </usuario><comentario>Mal</comentario><calificacion>1</calificacion><fecha>2025-09-06</fecha></opinion></producto></opiniones>

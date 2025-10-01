@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wishlists>
+    <!-- Ejemplo de usuario 1 -->
+    <user id="juanp">
+        <item>
+            <product_id>1</product_id>
+            <product_name>JC all logos</product_name>
+            <date_added>2025-01-15</date_added>
+        </item>
+        <item>
+            <product_id>3</product_id>
+            <product_name>Sad boyz</product_name>
+            <date_added>2025-01-16</date_added>
+        </item>
+    </user>
+    <!-- Ejemplo de usuario 2 -->
+    <user id="anam">
+        <item>
+            <product_id>2</product_id>
+            <product_name>New Era alllogos</product_name>
+            <date_added>2025-01-14</date_added>
+        </item>
+        <item>
+            <product_id>5</product_id>
+            <product_name>31 Hats storm</product_name>
+            <date_added>2025-01-17</date_added>
+        </item>
+    </user>
+<user id="usuario_demo"/></wishlists>

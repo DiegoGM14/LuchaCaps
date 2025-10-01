@@ -1,0 +1,43 @@
+[26-Jun-2025 18:28:00 UTC] PHP Warning:  Undefined variable $conexion in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:28:00 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_real_escape_string(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php:7
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php(7): mysqli_real_escape_string(NULL, 'Diego Yahel')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:29:43 UTC] PHP Warning:  Undefined variable $conexion in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:29:43 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_real_escape_string(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php:7
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php(7): mysqli_real_escape_string(NULL, 'Diego Yahel')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:29:57 UTC] PHP Warning:  Undefined variable $conexion in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:29:57 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_real_escape_string(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php:7
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php(7): mysqli_real_escape_string(NULL, 'yahel')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:31:20 UTC] PHP Warning:  Undefined variable $conexion in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:31:20 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_real_escape_string(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php:7
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php(7): mysqli_real_escape_string(NULL, 'yahel')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:34:09 UTC] PHP Warning:  Undefined variable $conexion in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:34:09 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_real_escape_string(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php:7
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php(7): mysqli_real_escape_string(NULL, 'yahel')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:34:48 UTC] PHP Warning:  Undefined variable $conexion in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:34:48 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_real_escape_string(): Argument #1 ($mysql) must be of type mysqli, null given in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php:7
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php(7): mysqli_real_escape_string(NULL, 'yahel')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/registro.php on line 7
+[26-Jun-2025 18:40:35 UTC] PHP Warning:  Undefined variable $conexion in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/test_conexion.php on line 13
+[06-Sep-2025 20:57:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/ejercicios.php on line 20
+[06-Sep-2025 20:57:02 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/ejercicios.php on line 20
+[06-Sep-2025 20:57:02 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/ejercicios.php on line 20
+[06-Sep-2025 20:57:11 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/dieta.php on line 20
+[06-Sep-2025 20:57:11 UTC] PHP Warning:  include(navbar.php): Failed to open stream: No such file or directory in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/dieta.php on line 20
+[06-Sep-2025 20:57:11 UTC] PHP Warning:  include(): Failed opening 'navbar.php' for inclusion (include_path='.:/opt/cpanel/ea-php81/root/usr/share/pear') in /home/ejasyjrp/marrongym.rodokizzzdev.com/marron/dieta.php on line 20
